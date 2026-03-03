@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">meret</string>
+    <string name="input_hint">Type or record your message...</string>
+</resources>
